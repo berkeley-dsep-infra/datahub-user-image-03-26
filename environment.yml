@@ -10,7 +10,7 @@ dependencies:
   - appmode==1.0.0
   - ipykernel = 6.29.5
   - jupyterlab-geojson==3.4.0
-  - requests==2.32.3
+  - requests==2.34.2
   - traitlets=5.14.3
 
   # jupyterbook
@@ -30,7 +30,7 @@ dependencies:
   - spacy-model-en_core_web_md=3.8.0
 
   # ls 88-3; neuro
-  - pillow=11.1.0
+  - pillow=11.3.0
 
   # modules
   - beautifulsoup4==4.12.3
@@ -92,9 +92,6 @@ dependencies:
   # Econ 148, https://github.com/berkeley-dsep-infra/datahub/issues/6791
   - jupysql==0.10.17
 
-  # Econ 148; Spring 2025; https://github.com/berkeley-dsep-infra/datahub/issues/6872
-  - lifelines==0.30.0
-
   # French 80, Fall 2025; https://github.com/berkeley-dsep-infra/datahub/issues/7501
   - geojson==3.2.0
   - pyproj==3.7.2
@@ -115,10 +112,6 @@ dependencies:
   - shapely==2.1.2
   - tskit==1.0.3
 
-  # Fix html export; issue #8598
-  - soupsieve==2.3.2.post1
-  - nbconvert==7.16.4
-
   # COMPSS 221; Spring 2027; issue #8625
   - xgboost==3.2.0
 
@@ -136,16 +129,13 @@ dependencies:
       # [DH-540], Physics 77/88, Fall 2025
       - otter-grader-labextension==0.1.1
 
-      # [DH-319] https://github.com/berkeley-dsep-infra/datahub/issues/5827, ESPM 157
-      - ibis-framework[pandas,duckdb]==9.2.0
-
       # [DH-384], L&S 22, Fall 2024
       # The 0.2.2 conda-forge package is 3y old as of 2025-01 and cannot be
       # installed with newer numpy.
       - lemminflect==0.2.3
 
       # Adding a11y-checker package to datahub image since it is required for demoing the extension in workshop hub to non Berkeley folks
-      - jupyterlab-a11y-checker==0.2.2
+      - jupyterlab-a11y-checker==0.2.9
 
       # [DH-488], Legal Studies 123, https://github.com/berkeley-dsep-infra/datahub/issues/6964
       - gensim==4.4.0
